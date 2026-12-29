@@ -8,7 +8,6 @@
 #
 # Запуск: просто нажать "Run" (▶) в Pydroid.
 # При первом запуске pyngrok может попросить authtoken — см. ниже.
-
 import asyncio
 import os
 import re
